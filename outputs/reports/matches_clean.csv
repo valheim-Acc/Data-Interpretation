@@ -1,0 +1,101 @@
+id,season,city,date,team1,team2,toss_winner,toss_decision,result,dl_applied,winner,result_margin,player_of_match,umpire1,umpire2,umpire3,year,month,toss_win_match,toss_decision_enc
+1,2022,Bangalore,2023-05-21,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Chennai Super Kings,23,Player_24,Umpire_3,Umpire_6,,2023,5,0,1
+2,2020,Mumbai,2023-04-27,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Royal Challengers Bangalore,44,Player_28,Umpire_3,Umpire_7,,2023,4,1,0
+3,2020,Kolkata,2023-05-18,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,runs,0,Chennai Super Kings,4,Player_26,Umpire_5,Umpire_2,,2023,5,1,0
+4,2023,Chennai,2023-05-06,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,40,Player_4,Umpire_6,Umpire_2,,2023,5,0,0
+5,2022,Kolkata,2023-04-08,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,runs,0,Mumbai Indians,14,Player_45,Umpire_2,Umpire_5,,2023,4,0,0
+6,2020,Delhi,2023-04-24,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,runs,0,Delhi Capitals,1,Player_8,Umpire_8,Umpire_3,,2023,4,1,1
+7,2022,Mumbai,2023-05-12,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Kolkata Knight Riders,28,Player_48,Umpire_7,Umpire_7,,2023,5,0,1
+8,2022,Jaipur,2023-04-01,Punjab Kings,Mumbai Indians,Punjab Kings,bat,runs,0,Punjab Kings,37,Player_14,Umpire_7,Umpire_9,,2023,4,1,1
+9,2023,Hyderabad,2023-05-04,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Sunrisers Hyderabad,49,Player_23,Umpire_7,Umpire_4,,2023,5,0,1
+10,2023,Kolkata,2023-05-12,Mumbai Indians,Punjab Kings,Punjab Kings,bat,runs,0,Mumbai Indians,6,Player_11,Umpire_7,Umpire_9,,2023,5,0,1
+11,2022,Delhi,2023-05-08,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Kolkata Knight Riders,41,Player_37,Umpire_1,Umpire_3,,2023,5,0,1
+12,2021,Delhi,2023-05-03,Rajasthan Royals,Punjab Kings,Punjab Kings,field,runs,0,Rajasthan Royals,12,Player_49,Umpire_8,Umpire_1,,2023,5,0,0
+13,2022,Jaipur,2023-05-21,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Punjab Kings,1,Player_32,Umpire_6,Umpire_7,,2023,5,0,1
+14,2021,Jaipur,2023-04-16,Punjab Kings,Chennai Super Kings,Punjab Kings,field,runs,0,Chennai Super Kings,34,Player_9,Umpire_6,Umpire_3,,2023,4,0,0
+15,2022,Kolkata,2023-04-01,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,runs,0,Sunrisers Hyderabad,32,Player_39,Umpire_2,Umpire_8,,2023,4,1,0
+16,2022,Kolkata,2023-05-26,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,runs,0,Delhi Capitals,35,Player_49,Umpire_2,Umpire_1,,2023,5,0,0
+17,2023,Mohali,2023-04-20,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,runs,0,Chennai Super Kings,19,Player_33,Umpire_8,Umpire_4,,2023,4,1,1
+18,2020,Chennai,2023-05-14,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,runs,0,Sunrisers Hyderabad,25,Player_35,Umpire_9,Umpire_4,,2023,5,0,1
+19,2023,Bangalore,2023-04-22,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Chennai Super Kings,48,Player_46,Umpire_6,Umpire_6,,2023,4,0,1
+20,2023,Mumbai,2023-04-16,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,runs,0,Mumbai Indians,47,Player_35,Umpire_1,Umpire_1,,2023,4,0,0
+21,2023,Hyderabad,2023-04-14,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,runs,0,Royal Challengers Bangalore,37,Player_35,Umpire_1,Umpire_4,,2023,4,0,1
+22,2021,Chennai,2023-04-08,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,wickets,0,Chennai Super Kings,31,Player_32,Umpire_6,Umpire_7,,2023,4,0,0
+23,2021,Mohali,2023-04-10,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,runs,0,Mumbai Indians,43,Player_35,Umpire_2,Umpire_9,,2023,4,0,1
+24,2023,Jaipur,2023-05-14,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,runs,0,Rajasthan Royals,8,Player_23,Umpire_2,Umpire_2,,2023,5,0,1
+25,2020,Kolkata,2023-05-06,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,runs,0,Kolkata Knight Riders,22,Player_43,Umpire_5,Umpire_1,,2023,5,0,0
+26,2023,Jaipur,2023-04-03,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,32,Player_16,Umpire_2,Umpire_3,,2023,4,1,1
+27,2022,Mumbai,2023-05-21,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Punjab Kings,23,Player_1,Umpire_2,Umpire_6,,2023,5,0,1
+28,2020,Delhi,2023-04-12,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,runs,0,Royal Challengers Bangalore,22,Player_37,Umpire_6,Umpire_9,,2023,4,0,1
+29,2023,Mohali,2023-05-26,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,runs,0,Chennai Super Kings,5,Player_39,Umpire_4,Umpire_1,,2023,5,1,0
+30,2021,Chennai,2023-04-26,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,runs,0,Mumbai Indians,31,Player_5,Umpire_4,Umpire_8,,2023,4,1,0
+31,2023,Mumbai,2023-04-19,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,runs,0,Rajasthan Royals,35,Player_12,Umpire_3,Umpire_1,,2023,4,1,0
+32,2022,Mumbai,2023-05-08,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,runs,0,Rajasthan Royals,35,Player_10,Umpire_2,Umpire_3,,2023,5,0,0
+33,2020,Hyderabad,2023-04-25,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,runs,0,Royal Challengers Bangalore,36,Player_37,Umpire_9,Umpire_8,,2023,4,1,0
+34,2021,Mohali,2023-04-12,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,runs,0,Sunrisers Hyderabad,23,Player_13,Umpire_7,Umpire_9,,2023,4,0,0
+35,2022,Bangalore,2023-04-04,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,wickets,0,Punjab Kings,13,Player_41,Umpire_3,Umpire_9,,2023,4,0,0
+36,2023,Mumbai,2023-05-27,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,runs,0,Mumbai Indians,35,Player_23,Umpire_9,Umpire_7,,2023,5,0,1
+37,2020,Bangalore,2023-04-18,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,runs,0,Mumbai Indians,23,Player_9,Umpire_1,Umpire_6,,2023,4,0,1
+38,2020,Jaipur,2023-04-08,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,29,Player_1,Umpire_6,Umpire_4,,2023,4,1,1
+39,2021,Delhi,2023-04-10,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,runs,0,Rajasthan Royals,44,Player_39,Umpire_3,Umpire_2,,2023,4,1,1
+40,2020,Kolkata,2023-05-25,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,runs,0,Delhi Capitals,3,Player_49,Umpire_9,Umpire_8,,2023,5,1,1
+41,2023,Jaipur,2023-04-11,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,21,Player_36,Umpire_3,Umpire_3,,2023,4,1,1
+42,2023,Delhi,2023-04-11,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,3,Player_32,Umpire_8,Umpire_6,,2023,4,1,1
+43,2023,Hyderabad,2023-04-04,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Royal Challengers Bangalore,28,Player_17,Umpire_9,Umpire_1,,2023,4,1,0
+44,2021,Bangalore,2023-05-05,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,runs,0,Royal Challengers Bangalore,6,Player_2,Umpire_8,Umpire_2,,2023,5,0,1
+45,2020,Chennai,2023-04-25,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,runs,0,Kolkata Knight Riders,11,Player_27,Umpire_1,Umpire_1,,2023,4,0,1
+46,2020,Jaipur,2023-04-21,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,runs,0,Punjab Kings,31,Player_37,Umpire_3,Umpire_1,,2023,4,0,1
+47,2023,Mohali,2023-05-08,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Kolkata Knight Riders,49,Player_34,Umpire_6,Umpire_6,,2023,5,1,1
+48,2023,Delhi,2023-04-23,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,runs,0,Sunrisers Hyderabad,17,Player_21,Umpire_2,Umpire_3,,2023,4,0,0
+49,2022,Delhi,2023-05-20,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,27,Player_33,Umpire_8,Umpire_7,,2023,5,1,1
+50,2023,Hyderabad,2023-05-06,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,runs,0,Kolkata Knight Riders,20,Player_13,Umpire_3,Umpire_9,,2023,5,0,1
+51,2023,Chennai,2023-04-26,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,runs,0,Rajasthan Royals,29,Player_21,Umpire_5,Umpire_2,,2023,4,0,1
+52,2021,Mumbai,2023-05-26,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Punjab Kings,46,Player_9,Umpire_9,Umpire_9,,2023,5,0,0
+53,2020,Bangalore,2023-04-20,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,8,Player_22,Umpire_7,Umpire_8,,2023,4,1,1
+54,2022,Delhi,2023-05-13,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,runs,0,Rajasthan Royals,46,Player_38,Umpire_3,Umpire_3,,2023,5,1,1
+55,2021,Kolkata,2023-04-17,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,runs,0,Rajasthan Royals,26,Player_25,Umpire_4,Umpire_3,,2023,4,1,0
+56,2023,Bangalore,2023-05-09,Punjab Kings,Delhi Capitals,Delhi Capitals,field,runs,0,Punjab Kings,49,Player_26,Umpire_2,Umpire_8,,2023,5,0,0
+57,2022,Mohali,2023-05-11,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,wickets,0,Punjab Kings,6,Player_30,Umpire_8,Umpire_7,,2023,5,0,0
+58,2023,Kolkata,2023-04-04,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,wickets,0,Chennai Super Kings,2,Player_49,Umpire_8,Umpire_6,,2023,4,0,0
+59,2020,Jaipur,2023-05-22,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,runs,0,Sunrisers Hyderabad,44,Player_20,Umpire_1,Umpire_4,,2023,5,0,1
+60,2020,Bangalore,2023-04-01,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,runs,0,Rajasthan Royals,36,Player_10,Umpire_5,Umpire_7,,2023,4,0,1
+61,2020,Mumbai,2023-04-15,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,runs,0,Mumbai Indians,9,Player_35,Umpire_1,Umpire_5,,2023,4,1,1
+62,2022,Bangalore,2023-04-08,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,runs,0,Royal Challengers Bangalore,12,Player_29,Umpire_8,Umpire_9,,2023,4,1,0
+63,2021,Kolkata,2023-04-13,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,runs,0,Chennai Super Kings,26,Player_18,Umpire_8,Umpire_8,,2023,4,1,0
+64,2020,Mumbai,2023-04-23,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,25,Player_40,Umpire_8,Umpire_3,,2023,4,1,1
+65,2022,Hyderabad,2023-04-20,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,runs,0,Chennai Super Kings,15,Player_27,Umpire_4,Umpire_6,,2023,4,1,0
+66,2021,Hyderabad,2023-04-10,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,runs,0,Delhi Capitals,2,Player_38,Umpire_4,Umpire_8,,2023,4,1,0
+67,2022,Bangalore,2023-04-04,Punjab Kings,Chennai Super Kings,Punjab Kings,field,runs,0,Chennai Super Kings,27,Player_43,Umpire_5,Umpire_4,,2023,4,0,0
+68,2020,Mumbai,2023-04-08,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,runs,0,Kolkata Knight Riders,18,Player_12,Umpire_4,Umpire_4,,2023,4,0,0
+69,2021,Mohali,2023-04-22,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Delhi Capitals,29,Player_1,Umpire_5,Umpire_5,,2023,4,0,1
+70,2020,Delhi,2023-04-21,Delhi Capitals,Punjab Kings,Delhi Capitals,field,runs,0,Delhi Capitals,15,Player_26,Umpire_9,Umpire_3,,2023,4,1,0
+71,2022,Mumbai,2023-05-11,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,wickets,0,Rajasthan Royals,34,Player_24,Umpire_9,Umpire_7,,2023,5,0,1
+72,2021,Hyderabad,2023-04-07,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Chennai Super Kings,28,Player_41,Umpire_1,Umpire_4,,2023,4,0,0
+73,2022,Bangalore,2023-04-24,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Chennai Super Kings,30,Player_32,Umpire_1,Umpire_8,,2023,4,0,1
+74,2021,Bangalore,2023-04-04,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,30,Player_29,Umpire_7,Umpire_7,,2023,4,1,1
+75,2023,Chennai,2023-04-08,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,wickets,0,Mumbai Indians,28,Player_3,Umpire_8,Umpire_7,,2023,4,1,1
+76,2023,Chennai,2023-04-24,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,runs,0,Chennai Super Kings,47,Player_46,Umpire_4,Umpire_4,,2023,4,1,0
+77,2023,Hyderabad,2023-04-04,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,19,Player_18,Umpire_2,Umpire_1,,2023,4,1,1
+78,2023,Hyderabad,2023-04-06,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,runs,0,Mumbai Indians,12,Player_9,Umpire_2,Umpire_5,,2023,4,1,1
+79,2022,Mohali,2023-05-17,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,46,Player_17,Umpire_9,Umpire_8,,2023,5,1,1
+80,2020,Chennai,2023-04-05,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,29,Player_18,Umpire_5,Umpire_4,,2023,4,1,0
+81,2021,Hyderabad,2023-04-25,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,42,Player_27,Umpire_8,Umpire_2,,2023,4,1,1
+82,2021,Chennai,2023-05-02,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Punjab Kings,28,Player_43,Umpire_1,Umpire_3,,2023,5,0,1
+83,2020,Bangalore,2023-04-08,Punjab Kings,Rajasthan Royals,Punjab Kings,field,runs,0,Rajasthan Royals,36,Player_34,Umpire_7,Umpire_8,,2023,4,0,0
+84,2020,Jaipur,2023-04-13,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,runs,0,Delhi Capitals,43,Player_9,Umpire_2,Umpire_5,,2023,4,1,0
+85,2022,Bangalore,2023-05-05,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Royal Challengers Bangalore,39,Player_30,Umpire_6,Umpire_2,,2023,5,1,1
+86,2022,Kolkata,2023-05-16,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,runs,0,Chennai Super Kings,49,Player_8,Umpire_5,Umpire_1,,2023,5,1,0
+87,2020,Chennai,2023-04-10,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,runs,0,Royal Challengers Bangalore,41,Player_17,Umpire_7,Umpire_5,,2023,4,1,0
+88,2020,Chennai,2023-04-20,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Kolkata Knight Riders,23,Player_18,Umpire_7,Umpire_1,,2023,4,1,0
+89,2021,Delhi,2023-04-12,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,runs,0,Punjab Kings,40,Player_49,Umpire_4,Umpire_6,,2023,4,1,1
+90,2021,Chennai,2023-05-27,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,runs,0,Rajasthan Royals,35,Player_13,Umpire_2,Umpire_3,,2023,5,1,0
+91,2020,Mohali,2023-05-12,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Punjab Kings,44,Player_10,Umpire_9,Umpire_7,,2023,5,0,1
+92,2021,Jaipur,2023-04-25,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,runs,0,Chennai Super Kings,4,Player_46,Umpire_9,Umpire_1,,2023,4,1,0
+93,2022,Mohali,2023-04-14,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,runs,0,Rajasthan Royals,6,Player_13,Umpire_2,Umpire_9,,2023,4,1,0
+94,2021,Chennai,2023-04-02,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,runs,0,Sunrisers Hyderabad,45,Player_41,Umpire_1,Umpire_3,,2023,4,0,1
+95,2021,Mumbai,2023-04-27,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,20,Player_18,Umpire_1,Umpire_8,,2023,4,1,1
+96,2020,Chennai,2023-04-09,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,runs,0,Chennai Super Kings,14,Player_28,Umpire_9,Umpire_3,,2023,4,1,0
+97,2023,Kolkata,2023-04-06,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,runs,0,Rajasthan Royals,34,Player_5,Umpire_2,Umpire_6,,2023,4,1,1
+98,2021,Hyderabad,2023-04-26,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,32,Player_40,Umpire_2,Umpire_8,,2023,4,1,1
+99,2020,Hyderabad,2023-04-13,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,48,Player_42,Umpire_4,Umpire_6,,2023,4,1,1
+100,2021,Mohali,2023-04-21,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,runs,0,Rajasthan Royals,42,Player_31,Umpire_2,Umpire_4,,2023,4,1,1
